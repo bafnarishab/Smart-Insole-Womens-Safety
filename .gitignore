@@ -1,0 +1,8 @@
+# OS X junk files
+.DS_Store
+
+# Arduino build artifacts
+build/
+bin/
+*.elf
+*.hex
